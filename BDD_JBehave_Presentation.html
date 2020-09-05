@@ -1,0 +1,167 @@
+<html>
+	<head>
+		<link rel="stylesheet" href="reveal.js\dist\reset.css">
+		<link rel="stylesheet" href="reveal.js\dist\reveal.css">
+		<link rel="stylesheet" href="reveal.js\dist\theme\solarized.css" id="theme">
+		<title>BDD Demo Presentation</title>
+	</head>
+	<body>
+		<div class="reveal">
+			<div class="slides">
+				<section id="1">
+					<h1 style="text-align: center">BDD</h1>
+				</section>
+				<section id="2">
+					<section id="2.0">
+						<h1 style="text-align: center">WHAT?</h1>
+					</section>
+					<section id="2.1">
+						<h4 style="text-align: left">WHAT</h4>
+						<table style="width:100%; height:100%; border: 0px; font-size: 80%;">
+								<tr><td></td></tr>
+								<tr>
+									<td>
+										<ul>
+											<span class="fragment">
+												<li>BDD - Behaviour Driven Development
+												</li>
+											</span>
+											<br/>
+											<span class="fragment">
+												<li>BDD describe how software is intended to behave, illustrating a particular business rule or requirement
+												</li>
+											</span>
+											<br/>
+											<span class="fragment">
+												<li>BDD is a synthesis and refinement of practices stemming from TDD and ATDD
+												</li>
+											</span>
+											<br/>
+											<span class="fragment">
+												<li>BDD is referred to as specification by examples
+												</li>
+											</span>
+											<br/>
+											<span class="fragment">
+												<li>acceptance criteria are defined prior development
+												</li>
+											</span>
+											<br/>
+											<span class="fragment">
+												<li>afford automatic generation of live technical and end user documentation
+												</li>
+											</span>
+										</ul>
+									</td>
+								</tr>
+							</table>
+						</section>
+				</section>
+				<section id="3">
+					<section id="3.0">
+						<h1 style="text-align: center">WHY?</h1>
+					</section>
+					<section id="3.1">
+						<h4 style="text-align: left">WHY</h4>
+						<table style="width:100%; height:100%; border: 0px; font-size: 80%;">
+								<tr><td></td></tr>
+								<tr>
+									<td>
+										<ul>
+											<span class="fragment">
+												<li>help in organization of conversation between DEV, QA and business users
+												</li>
+											</span>
+											<br/>
+											<span class="fragment">
+												<li>maintain both the requirement statement and the test conditions in same place
+												</li>
+											</span>
+											<br/>
+											<span class="fragment">
+												<li>given-when-then notation canvas is closer to simple language, so learning curve is much shorter
+												</li>
+											</span>
+											<br/>
+											<span class="fragment">
+												<li>focus on preventing defects rather than finding them
+												</li>
+											</span>
+											<br/>
+											<span class="fragment">
+												<li>leads to less rework caused by misunderstanding and vague requirements and quicker delivery
+												</li>
+											</span>
+										</ul>
+									</td>
+								</tr>
+							</table>
+						</section>
+				</section>
+				<section id="4">
+					<section id="4.0">
+						<h1 style="text-align: center">HOW?</h1>
+					</section>
+					<section id="4.1">
+						<h1 style="text-align: center">BDD using Jbehave</h1>
+					</section>
+					<section id="4.2">
+						<h4 style="text-align: left">Jbehave - Add dependencies</h4>
+						<table style="width:100%; height:100%; border: 0px; font-size: 80%;">
+							<tr>
+								<td>
+									<img class="plain" style="border: 0px; display: blok;" src="sources/jbehave_dependencies.png"/>
+								</td>
+							</tr>
+						</table>
+					</section>
+					<section id="4.3">
+						<h4 style="text-align: left">Jbehave - Set source code structure</h4>
+						<table style="width:100%; height:100%; border: 0px; font-size: 80%;">
+							<tr>
+								<td>
+									<img class="plain" style="border: 0px; display: blok;" src="sources/jbehave_code_structure.png"/>
+								</td>
+							</tr>
+						</table>
+					</section>
+					<section id="4.4">
+						<h4 style="text-align: left">Jbehave - Run tests and review results</h4>
+						<table style="width:100%; height:100%; border: 0px; font-size: 80%;">
+							<tr>
+								<td>
+									<img class="plain" style="border: 0px; display: blok;" height="60%" src="sources/jbehave_test_results.png"/>
+								</td>
+							</tr>
+						</table>
+					</section>
+					<section id="4.5">
+						<h4 style="text-align: left">Jbehave - Review rich format test reports</h4>
+						<table style="width:100%; height:100%; border: 0px; font-size: 80%;">
+							<tr>
+								<td>
+									<img class="plain" style="border: 0px; display: blok;" height="60%" src="sources/jbehave_test_report.png"/>
+								</td>
+							</tr>
+						</table>
+					</section>
+				</section>
+				<section id="5">
+					<section id="5.0">
+						<h1 style="text-align: center">Q & A</h4>
+					</section>
+				</section>
+			</div>
+		</div>
+		<script src="reveal.js\dist\reveal.js"></script>
+		<script src="reveal.js\plugin\notes\notes.js"></script>
+		<script src="reveal.js\plugin\markdown\markdown.js"></script>
+		<script src="reveal.js\plugin\highlight\highlight.js"></script>
+		<script>
+			Reveal.initialize({
+				hash: true,
+				plugins: [ RevealMarkdown, RevealHighlight, RevealNotes ]
+			});
+		</script>
+	</body>
+</html>
